@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eljos\\OneDrive\\Documents\\FabTrack2.0\\examen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89CD83A8-6570-424C-9B0E-070079422589}|examen\\examen.csproj|c:\\users\\eljos\\onedrive\\documents\\fabtrack2.0\\examen\\examen\\examen.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{89CD83A8-6570-424C-9B0E-070079422589}|examen\\examen.csproj|solutionrelative:examen\\examen.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "examen",
+              "DocumentMoniker": "C:\\Users\\eljos\\OneDrive\\Documents\\FabTrack2.0\\examen\\examen\\examen.csproj",
+              "RelativeDocumentMoniker": "examen\\examen.csproj",
+              "ToolTip": "C:\\Users\\eljos\\OneDrive\\Documents\\FabTrack2.0\\examen\\examen\\examen.csproj",
+              "RelativeToolTip": "examen\\examen.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-21T17:36:58.07Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
